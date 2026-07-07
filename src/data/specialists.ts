@@ -1,0 +1,147 @@
+export type Specialist = {
+  slug: string
+  name: string
+  specialty: string | null
+  image: string | null
+  imageStatus: 'ready' | 'weak' | 'missing'
+  sourceNote: string
+}
+
+export const specialists: Specialist[] = [
+  {
+    slug: 'abdulwahid-abdulhafiz-ibrahim',
+    name: 'د/ عبدالواحد عبدالحفيظ ابراهيم',
+    specialty: null,
+    image: '/assets-next/specialists/dr-abdulwahid-abdulhafiz-ibrahim.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1882KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'azzam-adnan-altaama',
+    name: 'د/ عزام عدنان الطعمة',
+    specialty: 'عيادة المخ والأعصاب',
+    image: '/assets-next/specialists/dr-azzam-adnan-altaama.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1852KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'khalid-mohammed-albadawi',
+    name: 'د/ خالد محمد البدوي',
+    specialty: null,
+    image: '/assets-next/specialists/dr-khalid-mohammed-albadawi.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1914KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'shawqi-hussein-alhayti',
+    name: 'د/ شوقي حسين الحايطي',
+    specialty: null,
+    image: '/assets-next/specialists/dr-shawqi-hussein-alhayti.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1459KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'ahmed-mohammed-ameen-alhamood',
+    name: 'د/ احمد محمد امين الحمود',
+    specialty: null,
+    image: '/assets-next/specialists/dr-ahmed-mohammed-ameen-alhamood.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1766KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'hussein-ali-ahmed',
+    name: 'د/ حسين علي احمد',
+    specialty: 'جراحة العظام',
+    image: '/assets-next/specialists/dr-hussein-ali-ahmed.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1697KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'ameen-saleh-jabr',
+    name: 'د/ امين صالح جبر',
+    specialty: null,
+    image: '/assets-next/specialists/dr-ameen-saleh-jabr.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1953KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'abdullah-naji-jadeeb',
+    name: 'د/ عبدالله ناجي جديب',
+    specialty: 'عيادة الأطفال',
+    image: '/assets-next/specialists/dr-abdullah-naji-jadeeb.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1849KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'mohammed-kamal-dharrar-haneesh',
+    name: 'محمد كمال ضرار حنيش',
+    specialty: 'أمراض القلب والأوعية الدموية',
+    image: '/assets-next/specialists/dr-mohammed-kamal-dharrar-haneesh.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — 1600KB PNG portrait, HIGH confidence',
+  },
+  {
+    slug: 'nidhal-ali-abdu-rabbo-alqadhi',
+    name: 'نضال علي عبده ربه القاضي',
+    specialty: null,
+    image: '/assets-next/specialists/nidhal-ali-abdu-rabbo-alqadhi.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — confirmed portrait, HIGH confidence',
+  },
+  {
+    slug: 'abdurrabuh-nasser-alsalhi',
+    name: 'د/ عبدربه ناصر عامر الصالحي',
+    specialty: null,
+    image: '/assets-next/specialists/dr-abdurrabuh-nasser-alsalhi.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — PNG portrait, HIGH confidence (replaces 20KB weak)',
+  },
+  {
+    slug: 'khalil-ahmed-qasim-saleh',
+    name: 'د/ خليل احمد قاسم صالح',
+    specialty: null,
+    image: '/assets-next/specialists/dr-khalil-ahmed-qasim-saleh.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — PNG portrait, HIGH confidence (replaces 34.6KB weak)',
+  },
+  {
+    slug: 'mohammed-muawiyah-ibrahim-alkhateeb',
+    name: 'د/ محمد معاوية ابراهيم الخطيب',
+    specialty: 'عيادة الأنف والأذن والحنجرة',
+    image: '/assets-next/specialists/dr-mohammed-muawiyah-ibrahim-alkhateeb.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — PNG portrait, HIGH confidence (replaces 49.5KB weak)',
+  },
+  {
+    slug: 'yasin-salem-ali-naeem',
+    name: 'ياسين سالم علي نعيم',
+    specialty: null,
+    image: '/assets-next/specialists/yasin-salem-ali-naeem.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — PNG portrait, HIGH confidence (replaces 45.9KB weak)',
+  },
+  {
+    slug: 'ahmed-alessa',
+    name: 'د احمد العيسي',
+    specialty: null,
+    image: '/assets-next/specialists/dr-ahmed-alessa.png',
+    imageStatus: 'ready',
+    sourceNote: 'assets-next — PNG portrait, HIGH confidence (replaces 36.9KB weak)',
+  },
+  {
+    slug: 'mahyoub-almikhlafi',
+    name: 'مهيوب المخلافي',
+    specialty: null,
+    image: null,
+    imageStatus: 'missing',
+    sourceNote: 'no new image in assets-next batch',
+  },
+  {
+    slug: 'nahed-ismail-zarzar',
+    name: 'ناهد اسماعيل زرزر',
+    specialty: 'عيادة النساء والولادة',
+    image: null,
+    imageStatus: 'missing',
+    sourceNote: 'no new image in assets-next batch',
+  },
+]

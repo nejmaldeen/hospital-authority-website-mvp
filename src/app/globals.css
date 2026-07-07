@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* ── Arabic font wired into Tailwind's sans stack ── */
+@theme inline {
+  --font-sans: var(--font-arabic);
+}
+
+/* ── Hero reveal animation (CSS-only, no JS library) ── */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animation-delay-100 { animation-delay: 100ms; }
+.animation-delay-150 { animation-delay: 150ms; }
+.animation-delay-200 { animation-delay: 200ms; }
+.animation-delay-300 { animation-delay: 300ms; }
+
+/* Honour reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in-up {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ── Global base ── */
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f7faf9;
+  color: #17324d;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* ── Google Reviews marquee carousel (CSS-only) ── */
+@keyframes marquee-slide {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  animation: marquee-slide 48s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none !important;
+    flex-wrap: wrap;
+    width: auto !important;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+  .marquee-track [aria-hidden="true"] {
+    display: none;
+  }
+}
+
+/* ── Consistent focus ring across all interactive elements ── */
+:focus-visible {
+  outline: 2px solid #007a5a;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── Skip-to-content for keyboard users ── */
+.skip-to-content {
+  position: absolute;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  top: -9rem;
+  z-index: 9999;
+  padding: 0.5rem 1.25rem;
+  background: #17324D;
+  color: white;
+  border-radius: 0 0 0.5rem 0.5rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: top 0.15s ease;
+}
+.skip-to-content:focus {
+  top: 0;
+  outline: 2px solid #0E9F8C;
+  outline-offset: 2px;
+}
+
+/* ── Card press state (scale on active for tactile feedback) ── */
+.card-pressable {
+  cursor: pointer;
+}
+.card-pressable:active {
+  transform: scale(0.98);
+}
+
+/* ── Image inner outline (consistent depth on images) ── */
+.img-outline::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* ── Staggered list children delay helper ── */
+.stagger > *:nth-child(1) { animation-delay: 0ms; }
+.stagger > *:nth-child(2) { animation-delay: 60ms; }
+.stagger > *:nth-child(3) { animation-delay: 120ms; }
+.stagger > *:nth-child(4) { animation-delay: 180ms; }
+.stagger > *:nth-child(5) { animation-delay: 240ms; }
+.stagger > *:nth-child(6) { animation-delay: 300ms; }

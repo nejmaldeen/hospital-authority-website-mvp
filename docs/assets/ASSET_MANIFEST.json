@@ -1,0 +1,504 @@
+{
+  "generated": "2026-06-23",
+  "task": "00A-Hospital-Assets-Cleanup-And-Project-Ready-Structure",
+  "source_zip": "D:\\hospital-authority-website-v2\\_incoming\\مستشفى الهيئة.zip.zip",
+  "total_assets": 48,
+  "assets": [
+    {
+      "final_path": "public/assets/logo/official-logo.jpg",
+      "arabic_name": "الشعار الرسمي",
+      "category": "logo",
+      "source_file": "hospital-assets/gallery/معرض الصور/logo-50.jpg",
+      "size_kb": 96,
+      "quality": 3,
+      "recommended_use": "header, footer, favicon",
+      "notes": "No transparent PNG available"
+    },
+    {
+      "final_path": "public/assets/logo/official-logo-small.jpg",
+      "arabic_name": "الشعار الصغير",
+      "category": "logo",
+      "source_file": "hospital-assets/homepage/logo.jpg",
+      "size_kb": 25,
+      "quality": 2,
+      "recommended_use": "secondary use",
+      "notes": "Very small"
+    },
+    {
+      "final_path": "public/assets/hero/hero-hospital-exterior.jpg",
+      "arabic_name": "خارج المستشفى",
+      "category": "hero",
+      "source_file": "hospital-assets/gallery/معرض الصور/IMG_6702.jpg",
+      "size_kb": 660,
+      "quality": 4,
+      "recommended_use": "PRIMARY HERO",
+      "notes": "Best quality available"
+    },
+    {
+      "final_path": "public/assets/hero/hero-hospital-building.jpg",
+      "arabic_name": "مبنى المستشفى",
+      "category": "hero",
+      "source_file": "hospital-assets/homepage/3.jpg",
+      "size_kb": 98,
+      "quality": 3,
+      "recommended_use": "secondary hero / carousel",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/hero/hero-hospital-entrance.jpg",
+      "arabic_name": "مدخل المستشفى",
+      "category": "hero",
+      "source_file": "hospital-assets/homepage/4.jpg",
+      "size_kb": 87,
+      "quality": 3,
+      "recommended_use": "secondary hero / carousel",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/hero/hero-hospital-banner.jpg",
+      "arabic_name": "البانر الرئيسي",
+      "category": "hero",
+      "source_file": "hospital-assets/homepage/2025.jpg",
+      "size_kb": 2004,
+      "quality": 2,
+      "recommended_use": "background only",
+      "notes": "Same file duplicated across all pages"
+    },
+    {
+      "final_path": "public/assets/clinics/internal-medicine.jpg",
+      "arabic_name": "عيادة باطنية عامة",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/01_عيادة باطنية عامة/01_عيادة باطنية عامة.jpg",
+      "size_kb": 51,
+      "quality": 3,
+      "recommended_use": "clinic card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/clinics/endoscopy.jpg",
+      "arabic_name": "عيادة مناظير الجهاز الهضمي",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/02_عيادة مناظير الجهاز الهضمي/02_عيادة مناظير الجهاز الهضمي.jpg",
+      "size_kb": 45,
+      "quality": 2,
+      "recommended_use": "clinic card",
+      "notes": "Small size"
+    },
+    {
+      "final_path": "public/assets/clinics/cardiology.png",
+      "arabic_name": "عيادة امراض القلب والاوعية الدموية",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/03_عيادة امراض القلب والاوعية الدموية/03_عيادة امراض القلب والاوعية الدموية.png",
+      "size_kb": 1171,
+      "quality": 3,
+      "recommended_use": "clinic card",
+      "notes": "Icon/graphic not a photograph"
+    },
+    {
+      "final_path": "public/assets/clinics/maxillofacial-surgery.jpg",
+      "arabic_name": "عيادة جراحة الوجة والفكين",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/04_عيادة جراحة الوجة والفكين/04_عيادة جراحة الوجة والفكين.jpg",
+      "size_kb": 51,
+      "quality": 3,
+      "recommended_use": "clinic card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/clinics/urology.jpg",
+      "arabic_name": "عيادة المسالك البولية",
+      "category": "clinics",
+      "source_file": null,
+      "size_kb": 0,
+      "quality": 0,
+      "recommended_use": null,
+      "notes": "MISSING — no source image in archive"
+    },
+    {
+      "final_path": "public/assets/clinics/ent.jpg",
+      "arabic_name": "عيادة الأنف والأذن والحنجرة",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/06_عيادة الأنف والأذن والحنجرة/06_عيادة الأنف والأذن والحنجرة.jpg",
+      "size_kb": 39,
+      "quality": 2,
+      "recommended_use": "clinic card",
+      "notes": "Small size"
+    },
+    {
+      "final_path": "public/assets/clinics/orthopedics.jpg",
+      "arabic_name": "جراحة العظام",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/07_جراحة العظام/07_جراحة العظام.jpg",
+      "size_kb": 233,
+      "quality": 4,
+      "recommended_use": "clinic card",
+      "notes": "Good quality"
+    },
+    {
+      "final_path": "public/assets/clinics/neurology.png",
+      "arabic_name": "عيادة المخ والأعصاب",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/08_عيادة المخ والأعصاب/08_عيادة المخ والأعصاب.png",
+      "size_kb": 787,
+      "quality": 3,
+      "recommended_use": "clinic card",
+      "notes": "Icon/graphic not a photograph"
+    },
+    {
+      "final_path": "public/assets/clinics/general-surgery.jpg",
+      "arabic_name": "عيادة الجراحة العامة",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/09_عي_ادة الجراحة العامة/09_عي_ادة الجراحة العامة.jpg",
+      "size_kb": 69,
+      "quality": 3,
+      "recommended_use": "clinic card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/clinics/psychiatry.jpg",
+      "arabic_name": "عيادة الرعاية النفسية",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/10_عي_ادة الرعاية النفسية/10_عي_ادة الرعاية النفسية.jpg",
+      "size_kb": 103,
+      "quality": 3,
+      "recommended_use": "clinic card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/clinics/pediatrics.jpg",
+      "arabic_name": "عيادة الأطفال",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/11_عيادة الأطفال/11_عيادة الأطفال.jpg",
+      "size_kb": 26,
+      "quality": 2,
+      "recommended_use": "clinic card",
+      "notes": "Small size"
+    },
+    {
+      "final_path": "public/assets/clinics/obstetrics-gynecology.jpg",
+      "arabic_name": "عيادة النساء والولادة",
+      "category": "clinics",
+      "source_file": "hospital-assets/clinics/12_عيادة النساء والولادة/12_عيادة النساء والولادة.jpg",
+      "size_kb": 15,
+      "quality": 1,
+      "recommended_use": "clinic card — needs replacement",
+      "notes": "Very small — needs replacement"
+    },
+    {
+      "final_path": "public/assets/specialists/abdulwahid-abdulhafiz-ibrahim.jpg",
+      "arabic_name": "د/ عبدالواحد عبدالحفيظ ابراهيم",
+      "category": "specialists",
+      "source_file": "hospital-assets/doctors/01_.../01_...jpg",
+      "size_kb": 259,
+      "quality": 4,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/azzam-adnan-altaama.jpg",
+      "arabic_name": "د/ عزام عدنان الطعمة",
+      "category": "specialists",
+      "source_file": "hospital-assets/doctors/02_.../02_...jpg",
+      "size_kb": 252,
+      "quality": 4,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/khalid-mohammed-albadawi.jpg",
+      "arabic_name": "د/ خالد محمد البدوي",
+      "category": "specialists",
+      "source_file": "hospital-assets/doctors/03_.../03_...jpg",
+      "size_kb": 254,
+      "quality": 4,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/abdullah-naji-jadeeb.jpg",
+      "arabic_name": "د/ عبدالله ناجي جديب",
+      "category": "specialists",
+      "size_kb": 116,
+      "quality": 3,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/shawqi-hussein-alhayti.jpg",
+      "arabic_name": "د/ شوقي حسين الحايطي",
+      "category": "specialists",
+      "size_kb": 223,
+      "quality": 4,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/abdurrabuh-nasser-alsalhi.jpg",
+      "arabic_name": "د/ عبدربه ناصر عامر الصالحي",
+      "category": "specialists",
+      "size_kb": 20,
+      "quality": 2,
+      "recommended_use": "doctor card — needs verification",
+      "notes": "Very small — possible placeholder"
+    },
+    {
+      "final_path": "public/assets/specialists/ahmed-mohammed-ameen-alhamood.jpg",
+      "arabic_name": "د/ احمد محمد امين الحمود",
+      "category": "specialists",
+      "size_kb": 247,
+      "quality": 4,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/khalil-ahmed-qasim-saleh.jpg",
+      "arabic_name": "د/ خليل احمد قاسم صالح",
+      "category": "specialists",
+      "size_kb": 35,
+      "quality": 2,
+      "recommended_use": "doctor card — needs verification",
+      "notes": "Small"
+    },
+    {
+      "final_path": "public/assets/specialists/hussein-ali-ahmed.jpg",
+      "arabic_name": "د/ حسين علي احمد",
+      "category": "specialists",
+      "size_kb": 235,
+      "quality": 4,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/ameen-saleh-jabr.jpg",
+      "arabic_name": "د/ امين صالح جبر",
+      "category": "specialists",
+      "size_kb": 239,
+      "quality": 4,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/specialists/mohammed-muawiyah-ibrahim-alkhateeb.jpg",
+      "arabic_name": "د/ محمد معاوية ابراهيم الخطيب",
+      "category": "specialists",
+      "size_kb": 50,
+      "quality": 2,
+      "recommended_use": "doctor card — needs verification",
+      "notes": "Small"
+    },
+    {
+      "final_path": "public/assets/specialists/yasin-salem-ali-naeem.jpg",
+      "arabic_name": "ياسين سالم علي نعيم",
+      "category": "specialists",
+      "size_kb": 46,
+      "quality": 2,
+      "recommended_use": "doctor card — needs verification",
+      "notes": "Small"
+    },
+    {
+      "final_path": "public/assets/specialists/ahmed-alessa.jpg",
+      "arabic_name": "د احمد العيسي",
+      "category": "specialists",
+      "size_kb": 37,
+      "quality": 2,
+      "recommended_use": "doctor card — needs verification",
+      "notes": "Small"
+    },
+    {
+      "final_path": "public/assets/specialists/nidhal-ali-abdu-rabbo-alqadhi.jpg",
+      "arabic_name": "نضال علي عبده ربه القاضي",
+      "category": "specialists",
+      "size_kb": 705,
+      "quality": 3,
+      "recommended_use": "doctor card — verify it's personal photo",
+      "notes": "Same file as general-surgery تفصيلي_66 — check if correct"
+    },
+    {
+      "final_path": "public/assets/specialists/mahyoub-almikhlafi.jpg",
+      "arabic_name": "مهيوب المخلافي",
+      "category": "specialists",
+      "size_kb": 9,
+      "quality": 1,
+      "recommended_use": "needs replacement",
+      "notes": "Very small — likely placeholder"
+    },
+    {
+      "final_path": "public/assets/specialists/nahed-ismail-zarzar.jpg",
+      "arabic_name": "ناهد اسماعيل زرزر",
+      "category": "specialists",
+      "size_kb": 8,
+      "quality": 1,
+      "recommended_use": "needs replacement",
+      "notes": "Very small — likely placeholder"
+    },
+    {
+      "final_path": "public/assets/specialists/mohammed-kamal-dharrar-haneesh.jpg",
+      "arabic_name": "محمد كمال ضرار حنيش",
+      "category": "specialists",
+      "size_kb": 99,
+      "quality": 3,
+      "recommended_use": "doctor card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/departments/emergency.jpg",
+      "arabic_name": "قسم الطوارئ",
+      "category": "departments",
+      "source_file": "hospital-assets/departments/قسم الطوارئ/2.jpg",
+      "size_kb": 250,
+      "quality": 4,
+      "recommended_use": "department card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/departments/internal-medicine-surgery.jpg",
+      "arabic_name": "قسم الباطنية والجراحة",
+      "category": "departments",
+      "source_file": "hospital-assets/departments/قسم الباطنية والجراحة/5.jpg",
+      "size_kb": 90,
+      "quality": 3,
+      "recommended_use": "department card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/departments/intensive-care.png",
+      "arabic_name": "قسم العناية المركزة",
+      "category": "departments",
+      "source_file": "hospital-assets/departments/قسم العناية المركزة/icu.png",
+      "size_kb": 1543,
+      "quality": 4,
+      "recommended_use": "department card",
+      "notes": "High quality PNG"
+    },
+    {
+      "final_path": "public/assets/departments/laboratory-blood-bank.jpg",
+      "arabic_name": "قسم المختبر وبنك الدم",
+      "category": "departments",
+      "source_file": "hospital-assets/departments/قسم المختبر وبنك الدم/lab-7.jpg",
+      "size_kb": 86,
+      "quality": 3,
+      "recommended_use": "department card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/departments/radiology.jpg",
+      "arabic_name": "قسم الأشعة",
+      "category": "departments",
+      "source_file": "hospital-assets/departments/الأشعة/676f05a161347.jpg",
+      "size_kb": 45,
+      "quality": 2,
+      "recommended_use": "department card — needs replacement",
+      "notes": "Small"
+    },
+    {
+      "final_path": "public/assets/departments/medical-clinics.jpg",
+      "arabic_name": "الاقسام الطبية",
+      "category": "departments",
+      "source_file": "hospital-assets/departments/الاقسام الطبية/14.jpg",
+      "size_kb": 110,
+      "quality": 3,
+      "recommended_use": "department card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/departments/nursery.jpg",
+      "arabic_name": "حضانة المواليد",
+      "category": "departments",
+      "source_file": null,
+      "size_kb": 0,
+      "quality": 0,
+      "recommended_use": null,
+      "notes": "MISSING"
+    },
+    {
+      "final_path": "public/assets/departments/surgical-operations.jpg",
+      "arabic_name": "غرف العمليات",
+      "category": "departments",
+      "source_file": null,
+      "size_kb": 0,
+      "quality": 0,
+      "recommended_use": null,
+      "notes": "MISSING"
+    },
+    {
+      "final_path": "public/assets/gallery/gallery-01.jpg",
+      "arabic_name": "صورة معرض 01",
+      "category": "gallery",
+      "source_file": "hospital-assets/gallery/معرض الصور/15.jpg",
+      "size_kb": 520,
+      "quality": 4,
+      "recommended_use": "gallery section",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/gallery/gallery-02.jpg",
+      "arabic_name": "صورة معرض 02",
+      "category": "gallery",
+      "source_file": "hospital-assets/gallery/معرض الصور/1655574355blobid0.jpg",
+      "size_kb": 260,
+      "quality": 3,
+      "recommended_use": "gallery section",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/gallery/gallery-03.jpg",
+      "arabic_name": "صورة معرض 03",
+      "category": "gallery",
+      "source_file": "hospital-assets/gallery/معرض الصور/1744123828blobid0.jpg",
+      "size_kb": 494,
+      "quality": 4,
+      "recommended_use": "gallery section",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/news/news-ceo-meeting.jpg",
+      "arabic_name": "نائب رئيس الهيئة يلتقي مع مدير مؤسسة بناء للتنمية",
+      "category": "news",
+      "source_file": "hospital-assets/media-news/.../3.jpg",
+      "size_kb": 98,
+      "quality": 3,
+      "recommended_use": "news card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/news/news-governor-visit.jpg",
+      "arabic_name": "وكيل محافظة مارب يزوران المستشفيات",
+      "category": "news",
+      "source_file": "hospital-assets/media-news/.../4.jpg",
+      "size_kb": 87,
+      "quality": 3,
+      "recommended_use": "news card",
+      "notes": ""
+    },
+    {
+      "final_path": "public/assets/news/news-who-visit.jpg",
+      "arabic_name": "زيارة وفد منظمة الصحة العالمية",
+      "category": "news",
+      "source_file": "hospital-assets/media-news/.../661949cc08671.jpg",
+      "size_kb": 44,
+      "quality": 2,
+      "recommended_use": "news card",
+      "notes": "Small"
+    },
+    {
+      "final_path": "public/assets/misc/site-background.jpg",
+      "arabic_name": "الخلفية العامة للموقع",
+      "category": "misc",
+      "source_file": "hospital-assets/homepage/2025.jpg",
+      "size_kb": 2004,
+      "quality": 2,
+      "recommended_use": "CSS background only",
+      "notes": "Same file in all pages — not a hero photo"
+    },
+    {
+      "final_path": "public/assets/misc/bone-icon.png",
+      "arabic_name": "أيقونة العظام",
+      "category": "misc",
+      "source_file": "hospital-assets/departments/الاقسام الطبية/bone.png",
+      "size_kb": 565,
+      "quality": 3,
+      "recommended_use": "UI icon",
+      "notes": ""
+    }
+  ]
+}
